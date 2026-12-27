@@ -507,6 +507,21 @@
   .stat-grid{backdrop-filter:none; background:var(--hero-border);}
   .stat{background:var(--hero-card);}
 
+
+  /* aproveitar toda a largura */
+  .hero-top > div:first-child{flex:1;}
+  .hero-desc{max-width:none !important;}
+  @media screen{ .hero-desc{font-size:16px !important; line-height:1.65 !important; margin-top:16px;} }
+  .pill-row{flex-wrap:wrap; gap:8px;}
+  .pill{font-size:12px; padding:6px 11px;}
+  #perfil p{max-width:none !important;}
+  @media screen{ #perfil > div > p:first-child{font-size:17px !important;} }
+  .tl-bullets, .tl-desc{max-width:none !important;}
+  @media screen and (min-width:761px){ .wrap{max-width:1040px;} }
+  .hero + main::before{display:none;}
+  main.wrap{padding-top:56px;}
+  @media screen and (max-width:760px){ main.wrap{padding-top:40px;} }
+
   /* PRINT / PDF */
   @page{ size:A4; margin:12mm 13mm; }
   @media print{
