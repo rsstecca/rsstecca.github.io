@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silvio César Stecca — Tech Lead &middot; Especialista TOTVS Protheus (ADVPL/TLPP)</title>
+<meta name="description" content="Tech Lead e Especialista TOTVS Protheus (ADVPL/TLPP, Po-UI, REST). 12+ anos de Protheus, 30 anos de TI. Integrações com CRM, e-commerce, bancos, BPM e IA. Belo Horizonte, MG · remoto/híbrido.">
+<meta name="keywords" content="ADVPL, TLPP, TOTVS Protheus, Tech Lead, Po-UI, Angular, REST, Fluig, SQL Server, NF-e, SPED, Reforma Tributária, Belo Horizonte">
+<meta name="author" content="Silvio César Stecca">
+<link rel="canonical" href="https://rsstecca.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://rsstecca.github.io/">
+<meta property="og:title" content="Silvio César Stecca — Tech Lead · Especialista TOTVS Protheus">
+<meta property="og:description" content="12+ anos de Protheus, 30 anos de TI. ADVPL/TLPP, Po-UI, integrações REST e IA aplicada ao ERP.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c1016">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c1016'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='700' fill='%233fd6c3' text-anchor='middle'%3ESCS%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Silvio César Stecca",
+  "jobTitle": "Tech Lead · Especialista TOTVS Protheus",
+  "url": "https://rsstecca.github.io/",
+  "email": "mailto:rsstecca@gmail.com",
+  "address": {"@type": "PostalAddress", "addressLocality": "Belo Horizonte", "addressRegion": "MG", "addressCountry": "BR"},
+  "sameAs": ["https://www.linkedin.com/in/silvio-c%C3%A9sar-stecca-devprotheus/", "https://github.com/rsstecca"],
+  "knowsAbout": ["ADVPL", "TLPP", "TOTVS Protheus", "Po-UI", "Angular", "REST APIs", "SQL Server", "Fluig", "NF-e", "SPED", "Reforma Tributária"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#16191f;
+    --muted:#5b6270;
+    --paper:#f6f3ec;
+    --card:#ffffff;
+    --border:#e4dfd2;
+
+    --hero-bg:#0c1016;
+    --hero-card:#171c24;
+    --hero-border:#2a3140;
+    --muted-lt:#9aa2b1;
+
+    --teal:#0f8f82;
+    --teal-lt:#3fd6c3;
+    --orange:#e07b1a;
+    --green:#34c37a;
+
+    --font-sans:'Inter', -apple-system, 'Segoe UI', sans-serif;
+    --font-mono:'JetBrains Mono', 'Courier New', monospace;
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--paper); color:var(--ink); font-family:var(--font-sans); font-size:16px; line-height:1.6;}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *{animation:none !important; transition:none !important;} }
+
+  /* idioma */
+  html[lang="pt-BR"] .en{display:none !important;}
+  html[lang="en"] .pt{display:none !important;}
+
+  a{color:var(--teal); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--teal-lt); outline-offset:2px; border-radius:4px;}
+
+  .wrap{max-width:980px; margin:0 auto; padding:0 24px;}
+
+  /* NAV */
+  .topbar{position:sticky; top:0; z-index:20; background:rgba(12,16,22,.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--hero-border);}
+  .topbar .wrap{display:flex; align-items:center; justify-content:space-between; gap:16px; height:52px;}
+  .brand{font-family:var(--font-mono); font-weight:700; color:var(--teal-lt); font-size:14px; letter-spacing:.5px;}
+  .brand:hover{text-decoration:none;}
+  .nav{display:flex; gap:20px; align-items:center;}
+  .nav a{font-family:var(--font-mono); font-size:12.5px; color:#c9ced8;}
+  .nav a:hover{color:#fff; text-decoration:none;}
+  .lang{display:inline-flex; border:1px solid var(--hero-border); border-radius:6px; overflow:hidden;}
+  .lang button{font-family:var(--font-mono); font-size:11.5px; font-weight:600; background:none; border:none; color:var(--muted-lt); padding:5px 9px; cursor:pointer;}
+  .lang button[aria-pressed="true"]{background:var(--teal-lt); color:var(--hero-bg);}
+
+  /* HERO */
+  .hero{background:var(--hero-bg); color:#fff; padding:52px 0 44px;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:var(--font-mono); font-size:12px; color:#d7f5e5; border:1px solid rgba(52,195,122,.45); background:rgba(52,195,122,.08); border-radius:999px; padding:5px 12px; margin-bottom:22px;}
+  .status .dot{width:8px; height:8px; border-radius:50%; background:var(--green); box-shadow:0 0 0 0 rgba(52,195,122,.6); animation:pulse 2s infinite;}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,195,122,.55);}70%{box-shadow:0 0 0 8px rgba(52,195,122,0);}100%{box-shadow:0 0 0 0 rgba(52,195,122,0);}}
+  .hero-top{display:flex; justify-content:space-between; align-items:flex-start; gap:28px; flex-wrap:wrap;}
+  .hero-name{font-size:48px; font-weight:800; line-height:1.05; letter-spacing:-0.8px;}
+  .hero-name .accent{color:var(--teal-lt);}
+  .hero-role{font-family:var(--font-mono); color:var(--orange); font-size:14px; font-weight:500; margin-top:14px; letter-spacing:0.3px;}
+  .hero-desc{color:#d7dbe3; font-size:16.5px; margin-top:18px; line-height:1.65; text-align:justify; hyphens:manual;}
+  .hero-desc b{color:#fff; font-weight:600;}
+
+  .avatar{width:104px; height:104px; border-radius:50%; border:2px solid var(--teal-lt); background:var(--hero-card); flex:none; display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-weight:700; font-size:28px; color:var(--teal-lt); overflow:hidden;}
+  .avatar img{width:100%; height:100%; object-fit:cover;}
+
+  .pill-row{display:flex; flex-wrap:wrap; gap:10px; margin-top:22px;}
+  .pill{font-family:var(--font-mono); font-size:12.5px; color:#e6e9ef; border:1px solid var(--hero-border); border-radius:6px; padding:7px 12px; display:inline-flex; align-items:center; gap:7px;}
+  a.pill:hover{border-color:var(--teal-lt); text-decoration:none;}
+  .pill span.k{color:var(--teal-lt);}
+
+  .cta-row{display:flex; flex-wrap:wrap; gap:10px; margin-top:18px;}
+  .btn{font-family:var(--font-mono); font-size:13px; font-weight:600; border-radius:6px; padding:10px 15px; display:inline-flex; align-items:center; gap:8px; cursor:pointer; transition:filter .15s ease, border-color .15s ease; border:1px solid transparent;}
+  .btn:hover{text-decoration:none; filter:brightness(1.08);}
+  .btn-primary{color:var(--hero-bg); background:var(--teal-lt);}
+  .btn-ghost{color:#e6e9ef; background:transparent; border-color:var(--hero-border);}
+  .btn-ghost:hover{border-color:var(--teal-lt);}
+
+  .stat-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--hero-border); margin-top:30px; border:1px solid var(--hero-border); border-radius:8px; overflow:hidden;}
+  .stat{background:var(--hero-card); padding:16px 16px;}
+  .stat .n{font-family:var(--font-mono); font-weight:700; font-size:28px; line-height:1.1;}
+  .stat .l{font-family:var(--font-mono); color:var(--muted-lt); font-size:10.5px; text-transform:uppercase; letter-spacing:0.5px; margin-top:6px;}
+
+  /* SECTIONS */
+  main{padding:56px 0 40px;}
+  section{margin-bottom:56px; scroll-margin-top:70px;}
+  section:last-child{margin-bottom:0;}
+  .sec-head{display:flex; align-items:center; gap:14px; margin-bottom:22px;}
+  .sec-num{font-family:var(--font-mono); font-size:12px; font-weight:600; color:var(--teal); background:rgba(15,143,130,0.1); border-radius:5px; padding:3px 7px;}
+  .sec-title{font-size:22px; font-weight:700; letter-spacing:-0.2px;}
+  .sec-rule{flex:1; height:1px; background:var(--border);}
+  .sec-lead{color:var(--muted); font-size:14.5px; margin:-8px 0 20px;}
+
+  #perfil p{color:#33363c; margin-bottom:14px; font-size:15.5px; text-align:justify; hyphens:auto;}
+  #perfil p:last-of-type{margin-bottom:0;}
+  #perfil .hl{font-family:var(--font-mono); font-size:14.5px; background:rgba(15,143,130,0.12); border-bottom:2px solid var(--teal); padding:0 2px;}
+
+  .value-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:24px;}
+  .value{background:var(--card); border:1px solid var(--border); border-radius:8px; padding:16px 18px;}
+  .value .t{font-weight:700; font-size:14.5px; display:flex; align-items:center; gap:8px;}
+  .value .t::before{content:""; width:8px; height:8px; border-radius:2px; background:var(--orange); flex:none;}
+  .value p{color:var(--muted) !important; font-size:13.5px !important; margin:6px 0 0 !important; text-align:left !important; line-height:1.5;}
+
+  /* PROJETOS */
+  .proj-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+  .proj{background:var(--card); border:1px solid var(--border); border-radius:10px; padding:20px 22px; display:flex; flex-direction:column; transition:border-color .15s ease, transform .15s ease;}
+  .proj:hover{border-color:var(--teal); transform:translateY(-2px);}
+  .proj.wide{grid-column:1 / -1;}
+  .proj.feat{background:var(--hero-bg); border-color:var(--hero-bg); color:#fff; grid-column:1 / -1;}
+  .proj-eyebrow{font-family:var(--font-mono); font-size:11.5px; color:var(--teal); text-transform:uppercase; letter-spacing:0.5px;}
+  .proj.feat .proj-eyebrow{color:var(--teal-lt);}
+  .proj-title{font-size:18px; font-weight:700; margin-top:6px; line-height:1.3;}
+  .proj.feat .proj-title{font-size:21px;}
+  .proj dl{margin-top:12px; font-size:13.8px; line-height:1.55;}
+  .proj dt{font-family:var(--font-mono); font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.4px; color:var(--orange); margin-top:9px;}
+  .proj dd{color:#3a3e45; text-align:justify; hyphens:auto;}
+  .proj.feat dd{color:#c9cfd9;}
+  .proj-tags{display:flex; flex-wrap:wrap; gap:6px; margin-top:auto; padding-top:14px;}
+  .proj-tags span{font-family:var(--font-mono); font-size:11px; color:var(--teal); border:1px solid var(--border); border-radius:5px; padding:3px 8px;}
+  .proj.feat .proj-tags span{color:var(--teal-lt); border-color:var(--hero-border);}
+  .more-int{margin-top:16px; background:var(--card); border:1px dashed var(--border); border-radius:10px; padding:14px 18px; font-size:13.8px; color:#3a3e45;}
+  .more-int b{font-family:var(--font-mono); font-size:11.5px; color:var(--teal); text-transform:uppercase; letter-spacing:.4px; margin-right:6px;}
+  .note{font-size:12px; color:var(--muted); margin-top:10px; font-style:italic;}
+
+  /* SKILLS */
+  .skills-cols{display:grid; grid-template-columns:1fr 1fr; gap:0 40px;}
+  .skill-group{margin-bottom:22px;}
+  .skill-cat{font-family:var(--font-mono); font-size:12px; font-weight:600; color:var(--teal); text-transform:uppercase; letter-spacing:0.4px; margin-bottom:10px;}
+  .skill-cat::before{content:"▸ ";}
+  .chip-row{display:flex; flex-wrap:wrap; gap:8px;}
+  .chip{font-family:var(--font-mono); font-size:12.5px; border:1px solid var(--border); border-radius:6px; padding:5px 10px; background:var(--card); color:#33363c;}
+  .chip.solid{background:var(--hero-bg); color:#fff; border-color:var(--hero-bg);}
+  .chip.new{border-color:var(--orange); color:#9a4e05;}
+
+  /* TIMELINE */
+  .timeline{position:relative; padding-left:26px;}
+  .timeline::before{content:""; position:absolute; left:5px; top:6px; bottom:6px; width:1px; background:var(--border);}
+  .tl-item{position:relative; margin-bottom:30px;}
+  .tl-item:last-child{margin-bottom:0;}
+  .tl-item::before{content:""; position:absolute; left:-26px; top:6px; width:11px; height:11px; border-radius:50%; background:var(--teal); border:2px solid var(--paper); box-shadow:0 0 0 1.5px var(--teal);}
+  .tl-item.condensed::before{background:var(--paper); box-shadow:0 0 0 1.5px #c9c2b1;}
+  .tl-row{display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;}
+  .tl-role{font-size:16.5px; font-weight:700;}
+  .tl-role .co{color:var(--teal); font-weight:600;}
+  .tl-meta{font-family:var(--font-mono); font-size:12px; color:var(--muted); white-space:nowrap;}
+  .tl-sub{display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; margin-top:12px; padding-top:12px; border-top:1px dashed var(--border);}
+  .tl-sub .r{font-weight:600; font-size:15px;}
+  .badge{font-family:var(--font-mono); font-size:10.5px; font-weight:600; color:#0b6b52; background:rgba(52,195,122,.14); border-radius:4px; padding:2px 7px; margin-left:8px; vertical-align:2px; white-space:nowrap;}
+  .tl-desc{color:var(--muted); font-size:14px; margin-top:4px; max-width:72ch;}
+  .tl-bullets{margin-top:10px; list-style:none; max-width:74ch;}
+  .tl-bullets li{font-size:14.2px; color:#33363c; margin-bottom:7px; padding-left:16px; position:relative;}
+  .tl-bullets li::before{content:"—"; position:absolute; left:0; color:var(--orange);}
+  .tl-bullets b{font-weight:600;}
+  .tl-item.condensed .tl-role{font-size:15px;}
+  .early{margin-top:8px; display:grid; gap:6px;}
+  .early div{font-size:13.5px; color:#3a3e45;}
+  .early span.y{font-family:var(--font-mono); font-size:11.5px; color:var(--muted); display:inline-block; min-width:96px;}
+
+  /* FORMACAO */
+  .edu-cols{display:grid; grid-template-columns:3fr 2fr; gap:0 40px;}
+  .edu-item{display:flex; justify-content:space-between; gap:14px; padding:11px 0; border-bottom:1px solid var(--border); flex-wrap:wrap;}
+  .edu-item:last-child{border-bottom:none;}
+  .edu-title{font-size:15px; font-weight:600;}
+  .edu-inst{color:var(--muted); font-size:13px; margin-top:2px;}
+  .edu-period{font-family:var(--font-mono); color:var(--orange); font-size:12.5px; white-space:nowrap;}
+
+  /* CONTATO */
+  .contact-card{background:var(--hero-bg); color:#fff; border-radius:12px; padding:28px 30px; display:grid; grid-template-columns:1.1fr 1fr; gap:28px; align-items:center;}
+  .contact-card h3{font-size:24px; font-weight:800; letter-spacing:-.3px;}
+  .contact-card h3 .accent{color:var(--teal-lt);}
+  .contact-card p{color:#c9cfd9; font-size:14.5px; margin-top:8px;}
+  .contact-list{display:grid; gap:10px;}
+  .contact-item{display:flex; justify-content:space-between; gap:12px; border-bottom:1px solid var(--hero-border); padding-bottom:8px;}
+  .contact-item:last-child{border-bottom:none; padding-bottom:0;}
+  .contact-item .k{font-family:var(--font-mono); font-size:11px; color:var(--muted-lt); text-transform:uppercase; letter-spacing:.4px; padding-top:2px;}
+  .contact-item a, .contact-item span.v{font-size:14.5px; color:#fff; text-align:right; word-break:break-word;}
+  .contact-item a:hover{color:var(--teal-lt);}
+
+  footer{background:var(--hero-bg); color:var(--muted-lt); font-family:var(--font-mono); font-size:12.5px; text-align:center; padding:22px 16px; margin-top:56px;}
+  footer .dot{color:var(--teal-lt);}
+
+  .print-only{display:none;}
+
+  @media screen and (max-width:760px){
+    .nav a{display:none;}
+    .hero{padding:36px 0 32px;}
+    .hero-name{font-size:34px;}
+    .hero-top{flex-direction:column-reverse;}
+    .avatar{width:80px; height:80px; font-size:22px;}
+    .stat-grid{grid-template-columns:repeat(2,1fr);}
+    .value-grid, .proj-grid, .skills-cols, .edu-cols, .contact-card{grid-template-columns:1fr;}
+    .contact-card{padding:24px 20px;}
+    .sec-title{font-size:19px;}
+    main{padding:40px 0 28px;}
+    .wrap{padding:0 16px;}
+  }
+
+
+  /* ===== CAMADA DE COR ===== */
+  :root{ --violet:#7c5cff; --blue:#2f7de1; --rose:#e0457b; --amber:#f2a516; }
+
+  /* hero com brilho colorido */
+  .hero{position:relative; overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 85% -10%, rgba(124,92,255,.28), transparent 60%),
+      radial-gradient(700px 380px at 0% 110%, rgba(63,214,195,.20), transparent 60%),
+      radial-gradient(500px 260px at 55% 40%, rgba(224,123,26,.10), transparent 70%),
+      var(--hero-bg);}
+  .hero::after{content:""; position:absolute; inset:0; pointer-events:none; opacity:.35;
+    background-image:linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+    background-size:36px 36px; mask-image:linear-gradient(180deg, #000 0%, transparent 85%); -webkit-mask-image:linear-gradient(180deg, #000 0%, transparent 85%);}
+  .hero .wrap{position:relative; z-index:1;}
+  .hero-name .accent{background:linear-gradient(90deg, var(--teal-lt), #5aa8ff 55%, var(--violet)); -webkit-background-clip:text; background-clip:text; color:transparent;}
+  .avatar{border:none; background:linear-gradient(var(--hero-card), var(--hero-card)) padding-box, linear-gradient(135deg, var(--teal-lt), var(--violet), var(--orange)) border-box; border:3px solid transparent; box-shadow:0 0 40px rgba(124,92,255,.35);}
+  .pill:nth-child(1) span.k{color:var(--rose);}
+  .pill:nth-child(2) span.k{color:#5aa8ff;}
+  .pill:nth-child(3) span.k{color:#b9a6ff;}
+  .pill:nth-child(4) span.k{color:var(--amber);}
+  .btn-primary{background:linear-gradient(90deg, var(--teal-lt), #5aa8ff); box-shadow:0 6px 20px rgba(63,214,195,.25);}
+
+  /* KPIs, cada um com sua cor */
+  .stat{position:relative; border-top:3px solid var(--c);}
+  .stat .n{color:var(--c) !important;}
+  .stat:nth-child(1){--c:var(--teal-lt);} .stat:nth-child(2){--c:var(--orange);}
+  .stat:nth-child(3){--c:#9d86ff;} .stat:nth-child(4){--c:#ff6f9c;}
+
+  /* faixa colorida no topo do conteúdo */
+  main{position:relative;}
+  .hero + main::before{content:""; position:absolute; left:24px; right:24px; top:0; height:4px; border-radius:0 0 4px 4px;
+    background:linear-gradient(90deg, var(--teal), var(--blue), var(--violet), var(--rose), var(--orange));}
+
+  /* cor por seção */
+  #perfil{--c:var(--teal);} #projetos{--c:var(--violet);} #competencias{--c:var(--blue);}
+  #experiencia{--c:var(--orange);} #formacao{--c:var(--rose);}
+  .sec-num{color:#fff; background:var(--c, var(--teal));}
+  .sec-rule{background:linear-gradient(90deg, var(--c, var(--teal)), transparent);  height:2px; opacity:.55;}
+
+  /* cards de valor */
+  .value{border-top:3px solid var(--c);}
+  .value .t::before{background:var(--c);}
+  .value:nth-child(1){--c:var(--teal);} .value:nth-child(2){--c:var(--blue);} .value:nth-child(3){--c:var(--violet);}
+
+  /* projetos: cada um com sua cor */
+  .proj{position:relative; overflow:hidden; border-top:4px solid var(--c);}
+  .proj:hover{border-color:var(--c); box-shadow:0 10px 28px -12px var(--c);}
+  .proj .proj-eyebrow{color:var(--c);}
+  .proj-tags span{color:var(--c); border-color:color-mix(in srgb, var(--c) 35%, transparent); background:color-mix(in srgb, var(--c) 8%, transparent);}
+  .proj-grid > .proj:nth-child(2){--c:var(--blue);}
+  .proj-grid > .proj:nth-child(3){--c:var(--teal);}
+  .proj-grid > .proj:nth-child(4){--c:var(--rose);}
+  .proj-grid > .proj:nth-child(5){--c:#1f9d55;}
+  .proj-grid > .proj:nth-child(6){--c:var(--orange);}
+  .proj.feat{--c:#b9a6ff; border:none;
+    background:radial-gradient(600px 300px at 100% 0%, rgba(124,92,255,.45), transparent 60%), radial-gradient(500px 260px at 0% 100%, rgba(63,214,195,.22), transparent 60%), var(--hero-bg);}
+  .proj.feat .proj-eyebrow{color:#b9a6ff;}
+  .proj.feat .proj-tags span{color:#d7ccff; border-color:rgba(185,166,255,.35); background:rgba(124,92,255,.15);}
+  .proj.feat dt{color:#ffb066;}
+  .more-int{border:1px solid color-mix(in srgb, var(--violet) 30%, transparent); background:color-mix(in srgb, var(--violet) 5%, #fff);}
+  .more-int b{color:var(--violet);}
+
+  /* competências: cor por grupo */
+  .skill-group{--c:var(--teal);}
+  .skills-cols > div:nth-child(1) .skill-group:nth-child(2){--c:var(--blue);}
+  .skills-cols > div:nth-child(1) .skill-group:nth-child(3){--c:#1f9d55;}
+  .skills-cols > div:nth-child(1) .skill-group:nth-child(4){--c:var(--rose);}
+  .skills-cols > div:nth-child(2) .skill-group:nth-child(1){--c:var(--orange);}
+  .skills-cols > div:nth-child(2) .skill-group:nth-child(2){--c:var(--violet);}
+  .skills-cols > div:nth-child(2) .skill-group:nth-child(3){--c:#5b6270;}
+  .skills-cols > div:nth-child(2) .skill-group:nth-child(4){--c:var(--amber);}
+  .skill-cat{color:var(--c);}
+  .chip{border-color:color-mix(in srgb, var(--c) 28%, var(--border));}
+  .chip.solid{background:var(--c); border-color:var(--c); color:#fff;}
+  .chip.new{border-color:var(--c); color:var(--c); background:color-mix(in srgb, var(--c) 8%, #fff);}
+
+  /* timeline com gradiente e cor por empresa */
+  .timeline::before{width:2px; left:4.5px; background:linear-gradient(180deg, var(--teal), var(--blue), var(--violet), var(--rose), #c9c2b1);}
+  .tl-item::before{background:var(--c); box-shadow:0 0 0 1.5px var(--c);}
+  .tl-item{--c:var(--teal);}
+  .tl-item:nth-child(2){--c:var(--blue);} .tl-item:nth-child(3){--c:var(--violet);} .tl-item:nth-child(4){--c:var(--rose);}
+  .tl-item .tl-role .co{color:var(--c);}
+  .tl-item.condensed{--c:#9aa2b1;}
+  .tl-item.condensed::before{background:var(--paper); box-shadow:0 0 0 1.5px var(--c);}
+  .tl-bullets li::before{color:var(--c);}
+  .badge{color:#fff; background:linear-gradient(90deg, #1f9d55, #34c37a);}
+
+  /* formação */
+  .edu-period{color:var(--rose);}
+
+  /* contato */
+  .contact-card{background:radial-gradient(600px 300px at 100% 0%, rgba(124,92,255,.40), transparent 60%), radial-gradient(500px 260px at 0% 100%, rgba(63,214,195,.25), transparent 60%), var(--hero-bg);}
+  .contact-card h3 .accent{background:linear-gradient(90deg, var(--teal-lt), #b9a6ff); -webkit-background-clip:text; background-clip:text; color:transparent;}
+  footer{border-top:3px solid; border-image:linear-gradient(90deg, var(--teal), var(--blue), var(--violet), var(--rose), var(--orange)) 1;}
+
+
+  /* ===== TIPOGRAFIA & POLIMENTO ===== */
+  :root{ --font-head:'Space Grotesk', 'Inter', sans-serif; --ink:#141821; --paper:#f7f5f0; --shadow:0 1px 2px rgba(20,24,33,.04), 0 8px 24px -12px rgba(20,24,33,.18); }
+  body{font-size:15.5px; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; font-feature-settings:"cv11","ss01";
+    background:radial-gradient(rgba(20,24,33,.05) 1px, transparent 1px) 0 0/22px 22px, var(--paper);}
+  ::selection{background:rgba(124,92,255,.25);}
+
+  /* hero */
+  .hero-name{font-family:var(--font-head); font-size:62px; font-weight:700; letter-spacing:-2px; line-height:.98;}
+  .hero-role{font-size:13px; letter-spacing:1.2px; color:#ffb066;}
+  .hero-desc{font-size:17.5px; line-height:1.7; color:#c9cfdb; max-width:780px; text-align:left;}
+  .hero-desc b{color:#fff;}
+  .status{font-size:11.5px; letter-spacing:.3px;}
+  .stat .n{font-family:var(--font-head); font-size:38px; letter-spacing:-1px;}
+  .stat .l{font-size:10px; letter-spacing:1px;}
+  .stat{padding:18px 18px 16px; background:rgba(23,28,36,.72);}
+  .stat-grid{backdrop-filter:blur(6px); background:rgba(42,49,64,.7);}
+  .pill{background:rgba(255,255,255,.03);}
+
+  /* títulos de seção */
+  section{margin-bottom:72px;}
+  .sec-head{gap:12px; margin-bottom:26px;}
+  .sec-num{font-size:11px; padding:5px 9px; border-radius:999px; letter-spacing:.5px; box-shadow:0 4px 14px -4px var(--c, var(--teal));}
+  .sec-title{font-family:var(--font-head); font-size:30px; font-weight:700; letter-spacing:-.8px;}
+  .sec-lead{font-size:15px; margin:-12px 0 22px;}
+
+  /* perfil */
+  #perfil p{font-size:16px; line-height:1.75; color:#3a3f48; text-align:left; max-width:820px;}
+  #perfil > div > p:first-child{font-size:19px; line-height:1.6; color:var(--ink); font-weight:500; letter-spacing:-.2px;}
+  #perfil .hl{font-family:var(--font-sans); font-size:inherit; font-weight:600; color:var(--ink); background:linear-gradient(180deg, transparent 58%, color-mix(in srgb, var(--hc, var(--teal)) 28%, transparent) 58%); border:none; padding:0 2px;}
+  #perfil .hl:nth-of-type(2n){--hc:var(--violet);}
+  #perfil .hl:nth-of-type(3n){--hc:var(--orange);}
+
+  /* cards */
+  .value, .proj, .more-int{border-radius:14px; box-shadow:var(--shadow);}
+  .value{padding:20px 20px; border:1px solid var(--border); border-top:3px solid var(--c);}
+  .value .t{font-family:var(--font-head); font-size:16px; letter-spacing:-.2px;}
+  .value p{font-size:14px !important;}
+
+  .proj{padding:24px 24px 20px; border:1px solid var(--border); border-top:4px solid var(--c);}
+  .proj-eyebrow{font-size:11px; letter-spacing:1px; font-weight:600;}
+  .proj-title{font-family:var(--font-head); font-size:21px; letter-spacing:-.4px; line-height:1.25; margin-top:8px;}
+  .proj.feat{padding:30px 32px 26px;}
+  .proj.feat .proj-title{font-size:27px; letter-spacing:-.6px;}
+  .proj.feat dl{display:grid; grid-template-columns:repeat(3,1fr); grid-template-rows:auto 1fr; grid-auto-flow:column; gap:0 26px;}
+  .proj.feat dt{justify-self:start;}
+  .proj.feat dd{font-size:14.5px;}
+  .proj dl{font-size:14.5px; line-height:1.6;}
+  .proj dt{display:inline-block; margin-top:14px; padding:2px 8px; border-radius:999px; font-size:10px; letter-spacing:.8px; color:var(--c); background:color-mix(in srgb, var(--c) 12%, transparent);}
+  .proj.feat dt{color:#ffd2a6; background:rgba(224,123,26,.22);}
+  .proj dd{margin-top:6px; color:#454a53; text-align:left;}
+  .proj.feat dd{color:#d3d8e2;}
+  .proj-tags span{border-radius:999px; padding:3px 10px; font-size:11px;}
+
+  /* competências */
+  .skills-cols{gap:0 48px;}
+  .skill-group{background:var(--card); border:1px solid var(--border); border-left:4px solid var(--c); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow); margin-bottom:16px;}
+  .skill-cat{font-size:11.5px; letter-spacing:1px;}
+  .skill-cat::before{content:"● ";}
+  .chip{border-radius:999px; padding:5px 12px; font-size:12px; background:#fbfaf7;}
+
+  /* experiência */
+  .tl-role{font-family:var(--font-head); font-size:19px; letter-spacing:-.3px;}
+  .tl-item.condensed .tl-role{font-size:16px;}
+  .tl-item:not(.condensed){background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px 22px; box-shadow:var(--shadow);}
+  .tl-item::before{top:22px; width:13px; height:13px;}
+  .tl-item.condensed::before{top:4px;}
+  .tl-item:not(.condensed)::before{left:-27px;}
+  .tl-bullets li{font-size:14.8px; line-height:1.6;}
+  .tl-bullets li::before{content:"▸";}
+  .tl-meta{font-size:11.5px; background:color-mix(in srgb, var(--c) 10%, transparent); color:color-mix(in srgb, var(--c) 70%, #333); padding:2px 9px; border-radius:999px;}
+  .tl-sub .r{font-family:var(--font-head); font-size:16.5px;}
+  .tl-item:not(.condensed) > .tl-row:nth-child(2) > div:first-child{font-family:var(--font-head); font-size:17px !important;}
+
+  /* formação */
+  .edu-cols{background:var(--card); border:1px solid var(--border); border-radius:14px; padding:8px 24px; box-shadow:var(--shadow);}
+  .edu-title{font-family:var(--font-head); font-size:16px; letter-spacing:-.2px;}
+  .edu-period{font-weight:600;}
+
+  /* contato */
+  .contact-card{border-radius:18px; padding:36px 38px; box-shadow:0 20px 50px -20px rgba(124,92,255,.55);}
+  .contact-card h3{font-family:var(--font-head); font-size:36px; letter-spacing:-1px; line-height:1.05;}
+  .contact-card p{font-size:15.5px; line-height:1.65;}
+
+  /* alinhamento justificado em todos os parágrafos */
+  .hero-desc, #perfil p, .value p, .proj dd, .tl-bullets li, .tl-desc, .contact-card p, .more-int, .sec-lead, .early div{
+    text-align:justify !important; text-justify:inter-word; hyphens:auto !important; -webkit-hyphens:auto !important; hyphenate-limit-chars:7 3 3;}
+
+  /* animação de entrada */
+  .reveal{opacity:0; transform:translateY(14px); transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1; transform:none;}
+
+  @media screen and (max-width:760px){
+    .hero-name{font-size:40px; letter-spacing:-1.2px;}
+    .hero-desc{font-size:16px;}
+    .sec-title{font-size:24px;}
+    #perfil > div > p:first-child{font-size:17px;}
+    .proj.feat dl{display:block;}
+    .proj.feat .proj-title{font-size:22px;}
+    .stat .n{font-size:30px;}
+    .contact-card h3{font-size:28px;}
+    .tl-item:not(.condensed){padding:14px 16px;}
+    section{margin-bottom:52px;}
+  }
+
+
+  /* ===== TEMA CLÁSSICO: verde-água + laranja, sem branco puro ===== */
+  :root{
+    --violet:var(--teal); --blue:var(--teal); --rose:var(--orange); --amber:var(--orange);
+    --paper:#f1ede3; --card:#f8f5ee; --border:#e0d9c8;
+    --shadow:0 1px 2px rgba(20,24,33,.04), 0 6px 18px -12px rgba(20,24,33,.16);
+  }
+  body{background:var(--paper);}
+  /* hero: só verde-água e laranja, mais sóbrio */
+  .hero{background:
+      radial-gradient(800px 380px at 90% -10%, rgba(63,214,195,.16), transparent 60%),
+      radial-gradient(600px 300px at 0% 110%, rgba(224,123,26,.12), transparent 60%),
+      var(--hero-bg);}
+  .hero-name .accent{background:none; -webkit-background-clip:initial; background-clip:initial; color:var(--teal-lt);}
+  .avatar{background:var(--hero-card); border:2px solid var(--teal-lt); box-shadow:0 0 30px rgba(63,214,195,.18);}
+  .hero-role{color:var(--orange);}
+  .pill:nth-child(1) span.k, .pill:nth-child(2) span.k, .pill:nth-child(3) span.k{color:var(--teal-lt);}
+  .pill:nth-child(4) span.k{color:var(--orange);}
+  .btn-primary{background:var(--teal-lt); box-shadow:none;}
+  .stat:nth-child(odd){--c:var(--teal-lt);} .stat:nth-child(even){--c:var(--orange);}
+  .stat{border-top:none;}
+  .hero + main::before{background:linear-gradient(90deg, var(--teal), var(--orange));}
+  /* seções: número em verde-água, como antes */
+  .sec-num{color:var(--teal); background:rgba(15,143,130,.12); box-shadow:none;}
+  .sec-rule{background:var(--border); height:1px; opacity:1;}
+  #perfil .hl{--hc:var(--teal) !important;}
+  /* cards em tom creme, sem branco */
+  .value{border-top:3px solid var(--c);}
+  .value:nth-child(2){--c:var(--orange);}
+  .proj{background:var(--card);}
+  .proj-grid > .proj:nth-child(even){--c:var(--teal);}
+  .proj-grid > .proj:nth-child(odd){--c:var(--orange);}
+  .proj.feat{--c:var(--teal-lt);
+    background:radial-gradient(600px 280px at 100% 0%, rgba(63,214,195,.14), transparent 60%), var(--hero-bg);}
+  .proj.feat .proj-eyebrow{color:var(--teal-lt);}
+  .proj.feat .proj-tags span{color:var(--teal-lt); border-color:var(--hero-border); background:transparent;}
+  .proj.feat dt{color:#ffc58f; background:rgba(224,123,26,.2);}
+  .more-int{background:var(--card); border:1px dashed var(--border);}
+  .more-int b{color:var(--teal);}
+  /* competências: chips sólidos escuros como no original */
+  .skill-group, .skills-cols > div .skill-group{--c:var(--teal); background:var(--card);}
+  .skills-cols > div:nth-child(2) .skill-group{--c:var(--orange);}
+  .chip{background:transparent; border-color:var(--border);}
+  .chip.solid{background:var(--hero-bg); border-color:var(--hero-bg); color:#fff;}
+  .chip.new{color:#a95a0c; border-color:var(--orange); background:rgba(224,123,26,.08);}
+  /* experiência */
+  .timeline::before{width:1px; left:5px; background:var(--border);}
+  .tl-item, .tl-item:nth-child(n){--c:var(--teal);}
+  .tl-item.condensed{--c:#a39c8b;}
+  .tl-item:not(.condensed){background:var(--card);}
+  .tl-bullets li::before{color:var(--orange);}
+  .tl-meta{background:transparent; color:var(--muted); padding:0;}
+  .badge{background:rgba(15,143,130,.14); color:var(--teal);}
+  .edu-cols{background:var(--card);}
+  .edu-period{color:var(--orange);}
+  /* contato e rodapé */
+  .contact-card{background:radial-gradient(500px 260px at 100% 0%, rgba(63,214,195,.14), transparent 60%), var(--hero-bg); box-shadow:none;}
+  .contact-card h3 .accent{background:none; -webkit-background-clip:initial; background-clip:initial; color:var(--teal-lt);}
+  footer{border-top:none;}
+  ::selection{background:rgba(63,214,195,.3);}
+
+
+  /* timeline: bolinhas centralizadas na linha e com folga */
+  .timeline{padding-left:38px;}
+  .timeline::before{left:12px !important; width:2px !important; top:10px; bottom:10px;}
+  .tl-item::before, .tl-item.condensed::before{width:14px !important; height:14px !important; left:-32px !important; z-index:2; border:3px solid var(--paper) !important; box-sizing:border-box;}
+  .tl-item:not(.condensed)::before{left:-33px !important; top:22px !important;}
+  .tl-item.condensed::before{top:5px !important; background:var(--paper) !important; border:2px solid var(--c) !important; box-shadow:0 0 0 3px var(--paper) !important;}
+  .tl-item:not(.condensed)::before{box-shadow:0 0 0 2px var(--c), 0 0 0 5px var(--paper) !important;}
+
+
+  /* cabeçalho na cor sólida original */
+  .hero{background:var(--hero-bg) !important;}
+  .hero::after{display:none;}
+  .topbar{background:var(--hero-bg);}
+  .stat-grid{backdrop-filter:none; background:var(--hero-border);}
+  .stat{background:var(--hero-card);}
+
+  /* PRINT / PDF */
+  @page{ size:A4; margin:12mm 13mm; }
+  @media print{
+    .no-print, .topbar, .status, #contato, footer{display:none !important;}
+    .print-only{display:block;}
+    body{background:#fff !important;}
+    .reveal{opacity:1 !important; transform:none !important;}
+    .value, .proj, .more-int, .skill-group, .tl-item:not(.condensed), .edu-cols{box-shadow:none !important;}
+    .hero-name{letter-spacing:-1px;}
+    .sec-title{font-size:16px !important; letter-spacing:-.3px;}
+    .stat .n{font-size:20px !important;}
+    #perfil > div > p:first-child{font-size:12px !important;}
+    .proj.feat .proj-title{font-size:14px !important;}
+    .proj.feat dl{gap:0 12px;}
+    .proj dt{margin-top:4px; padding:1px 6px;}
+    .proj.feat dt{color:var(--orange) !important; background:rgba(224,123,26,.12) !important;}
+    .skill-group{padding:6px 8px; margin-bottom:6px;}
+    .tl-item:not(.condensed){padding:8px 12px;}
+    .tl-item::before{top:12px;}
+    .tl-item:not(.condensed)::before{top:12px !important;}
+    .tl-role{font-size:13px !important;}
+    .edu-cols{padding:2px 12px;}
+    .hero-desc b{background:none;}
+    .proj.feat{padding:10px 12px !important;}
+    .proj.feat dd, .proj dd{font-size:10px !important; margin-top:2px; line-height:1.35;}
+    .proj{padding:10px 12px !important;}
+    .proj-title{font-size:12.5px !important;}
+    .tl-sub .r, .tl-item:not(.condensed) > .tl-row:nth-child(2) > div:first-child{font-size:12px !important;}
+    .tl-bullets li{font-size:10.5px !important; line-height:1.4;}
+    .tl-item.condensed .tl-role{font-size:12px !important;}
+    .tl-meta{font-size:9.5px !important;}
+    .skill-group{break-inside:avoid;}
+    .value .t{font-size:12px;}
+    #perfil p{font-size:11.2px !important; line-height:1.45 !important;}
+    .edu-title{font-size:12px !important;}
+    .contact-card h3{font-size:16px !important;}
+    section{margin-bottom:12px !important;}
+    .hero::after, .hero + main::before{display:none !important;}
+    .avatar{box-shadow:none !important; border:2px solid var(--violet) !important;}
+    .stat{border-top-width:2px;}
+    .proj:hover{box-shadow:none;}
+    .proj.feat{border-top:4px solid var(--teal) !important;}
+    .proj.feat dt{color:var(--orange) !important;}
+    .proj.feat .proj-eyebrow{color:var(--violet) !important;}
+    .proj.feat .proj-tags span{color:var(--violet) !important; background:transparent !important;}
+    html, body{background:#fff;}
+    body{font-size:11px; line-height:1.38;}
+    a{color:var(--ink) !important; text-decoration:none;}
+    .wrap{max-width:100%; padding:0;}
+    *{-webkit-print-color-adjust:exact; print-color-adjust:exact;}
+    .hero{background:#fff !important; color:var(--ink) !important; padding:0 0 12px; border-bottom:2px solid var(--ink);}
+    .hero-name{font-size:30px;}
+    .hero-role{color:var(--orange) !important; margin-top:6px;}
+    .hero-desc{color:#333 !important; font-size:12px; margin-top:8px;}
+    .hero-desc b{color:var(--ink) !important;}
+    .avatar{background:#fff !important; color:var(--ink) !important; border-color:var(--ink) !important; width:60px; height:60px; font-size:17px;}
+    .pill-row{margin-top:10px; gap:6px;}
+    .pill{color:var(--ink) !important; border-color:var(--border) !important; padding:3px 8px; font-size:10.5px;}
+    .pill span.k{color:var(--teal) !important;}
+    .stat-grid{border-color:var(--border) !important; background:var(--border) !important; margin-top:12px;}
+    .stat{background:#fff !important; padding:8px 10px;}
+    .stat .n{font-size:18px;}
+    .stat .l{color:var(--muted) !important; font-size:9px;}
+    main{padding:14px 0 0;}
+    section{margin-bottom:11px;}
+    .sec-head{margin-bottom:10px;}
+    .sec-title{font-size:15px;}
+    .sec-lead{margin:-4px 0 8px; font-size:11px;}
+    #perfil p{font-size:11.3px; margin-bottom:4px;}
+    .value-grid{display:none !important;}
+    .value{padding:8px 10px;}
+    .value p{font-size:10.8px !important;}
+    .proj-grid{gap:8px;}
+    .proj{padding:10px 12px; break-inside:avoid; transform:none !important;}
+    .proj.feat{background:#fff !important; color:var(--ink) !important; border:1px solid var(--border) !important; border-top:4px solid var(--violet) !important;}
+    .proj.feat dd{color:#333 !important;}
+    .proj-title, .proj.feat .proj-title{font-size:13px;}
+    .proj dl{font-size:10px; margin-top:2px; line-height:1.34;}
+    .proj dt{margin-top:4px; font-size:9.5px;}
+    .proj-tags{padding-top:6px;}
+    .proj-tags span{font-size:9.5px; padding:1px 6px;}
+    .more-int{padding:8px 10px; font-size:10.8px; margin-top:8px;}
+    .note{display:none;}
+    .skill-group{margin-bottom:8px;}
+    .chip{font-size:10px; padding:2px 7px;}
+    .chip-row{gap:4px;}
+    .tl-item{break-inside:avoid; margin-bottom:8px;}
+    .tl-item:first-child{break-inside:auto;}
+    .tl-bullets li{break-inside:avoid;}
+    .tl-role{font-size:13px;}
+    .tl-bullets li{font-size:10.8px; margin-bottom:2px;}
+    .tl-bullets{margin-top:5px;}
+    .tl-sub{margin-top:6px; padding-top:6px;}
+    .early div{font-size:10.5px;}
+    .tl-desc{font-size:10.8px;}
+    .tl-meta{font-size:10px;}
+    .sec-head{break-after:avoid;}
+    .edu-period{font-size:10.5px;}
+    .edu-inst{font-size:10.5px;}
+    .edu-item{padding:3px 0;}
+    .edu-title{font-size:12px;}
+    #experiencia, #formacao{break-before:auto;}
+    .contact-card{background:#fff !important; color:var(--ink) !important; border:1.5px solid var(--ink); padding:12px 14px; break-inside:avoid;}
+    .contact-card h3{font-size:15px;}
+    .contact-card p{color:#333 !important; font-size:11px;}
+    .contact-item{border-color:var(--border) !important;}
+    .contact-item .k{color:var(--muted) !important;}
+    .contact-item a, .contact-item span.v{color:var(--ink) !important; font-size:11.5px;}
+    footer{background:#fff !important; color:var(--muted) !important; padding:10px 0 0; border-top:1px solid var(--border); margin-top:14px; font-size:10px;}
+    footer .dot{color:var(--teal) !important;}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar no-print">
+  <div class="wrap">
+    <a class="brand" href="#top">~/silvio.stecca</a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#perfil"><span class="pt">perfil</span><span class="en">profile</span></a>
+      <a href="#projetos"><span class="pt">projetos</span><span class="en">projects</span></a>
+      <a href="#competencias"><span class="pt">competências</span><span class="en">skills</span></a>
+      <a href="#experiencia"><span class="pt">experiência</span><span class="en">experience</span></a>
+      <a href="#contato"><span class="pt">contato</span><span class="en">contact</span></a>
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="pt-BR" aria-pressed="true">PT</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="status">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="pt">Aberto a novas oportunidades · Tech Lead / Especialista Protheus · CLT ou PJ</span>
+      <span class="en">Open to new opportunities · Tech Lead / Protheus Specialist · full-time or contractor</span>
+    </div>
+    <div class="hero-top">
+      <div style="flex:1; min-width:260px;">
+        <h1 class="hero-name">SILVIO CÉSAR<br><span class="accent">STECCA</span></h1>
+        <div class="hero-role">TECH LEAD &middot; <span class="pt">ESPECIALISTA</span><span class="en">SPECIALIST</span> ADVPL/TLPP &middot; TOTVS PROTHEUS</div>
+      </div>
+      <!-- Para usar foto: troque "SCS" por <img src="foto.jpg" alt="Silvio César Stecca"> -->
+      <div class="avatar" aria-hidden="true">SCS</div>
+    </div>
+
+    <p class="hero-desc pt">Faço do <b>TOTVS Protheus</b> o centro das operações da empresa: integro o ERP com <b>CRM, e-commerce, bancos, BPM e IA</b>, padronizo e versiono o código, e lidero o time técnico para entregar com previsibilidade. São <b>30 anos de TI</b> — de infraestrutura e Clipper a <b>ADVPL/TLPP, Po-UI e APIs REST</b> — e mais de 12 anos dedicados ao Protheus.</p>
+    <p class="hero-desc en">I make <b>TOTVS Protheus</b> the hub of a company's operations: I integrate the ERP with <b>CRM, e-commerce, banks, BPM and AI</b>, standardize and version the code, and lead the technical team to deliver predictably. <b>30 years in IT</b> — from infrastructure and Clipper to <b>ADVPL/TLPP, Po-UI and REST APIs</b> — with 12+ years dedicated to Protheus.</p>
+
+    <div class="pill-row">
+      <a class="pill" href="mailto:rsstecca@gmail.com"><span class="k">@</span> rsstecca@gmail.com</a>
+      <a class="pill" href="https://www.linkedin.com/in/silvio-c%C3%A9sar-stecca-devprotheus/" target="_blank" rel="noopener"><span class="k">in</span> /silvio-césar-stecca-devprotheus</a>
+      <a class="pill" href="https://github.com/rsstecca" target="_blank" rel="noopener"><span class="k">gh</span> /rsstecca</a>
+      <span class="pill"><span class="k">loc</span> Belo Horizonte, MG &middot; <span class="pt">remoto / híbrido</span><span class="en">remote / hybrid</span></span>
+      <span class="pill print-only"><span class="k">tel</span> (31) 99549-5515</span>
+      <span class="pill print-only"><span class="k">web</span> rsstecca.github.io</span>
+    </div>
+    <div class="cta-row no-print">
+      <a class="btn btn-primary pt" href="Curriculo_Silvio_Cesar_Stecca.pdf" download>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+        Baixar currículo (PDF)
+      </a>
+      <a class="btn btn-primary en" href="Resume_Silvio_Cesar_Stecca.pdf" download>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+        Download résumé (PDF)
+      </a>
+      <a class="btn btn-ghost" href="https://wa.me/5531995495515" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn-ghost" href="#projetos"><span class="pt">Ver projetos ↓</span><span class="en">See projects ↓</span></a>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat"><div class="n" style="color:var(--teal-lt);">30</div><div class="l"><span class="pt">anos em TI</span><span class="en">years in IT</span></div></div>
+      <div class="stat"><div class="n" style="color:var(--orange);">12+</div><div class="l"><span class="pt">anos de Protheus</span><span class="en">years of Protheus</span></div></div>
+      <div class="stat"><div class="n" style="color:var(--teal-lt);">12</div><div class="l"><span class="pt">módulos Protheus</span><span class="en">Protheus modules</span></div></div>
+      <div class="stat"><div class="n" style="color:var(--orange);">10+</div><div class="l"><span class="pt">integrações entregues</span><span class="en">integrations delivered</span></div></div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="perfil">
+    <div class="sec-head"><span class="sec-num">01</span><h2 class="sec-title"><span class="pt">Perfil</span><span class="en">Profile</span></h2><span class="sec-rule"></span></div>
+    <div class="pt">
+      <p>Sou <span class="hl">Tech Lead</span> na VMI Security, onde respondo pela arquitetura, pelos padrões de código e pela carteira de projetos de sistemas — e continuo com a mão no código. Organizei o atendimento de chamados da equipe e elevei a qualidade e o cumprimento de prazos das entregas.</p>
+      <p>Minha especialidade é fazer o Protheus conversar com o resto da empresa: <span class="hl">APIs REST/SOAP</span>, jobs, workflows e telas modernas em <span class="hl">Po-UI/Angular</span>, integrando o ERP a CRM, e-commerce B2B, BPM (Fluig), bancos, plataformas de mobilidade, saúde ocupacional e, mais recentemente, a modelos de <span class="hl">IA generativa</span>.</p>
+      <p>Tenho base forte na área fiscal — <span class="hl">NF-e, NFS-e, SPED, EDI, CNAB, SINTEGRA, eSocial</span> e Reforma Tributária (CBS/IBS) — e em banco de dados (SQL Server, Oracle, MySQL). Duas passagens pela própria TOTVS me deram visão de produto e de como o padrão funciona por dentro.</p>
+    </div>
+    <div class="en">
+      <p>I'm the <span class="hl">Tech Lead</span> at VMI Security, responsible for architecture, coding standards and the systems project portfolio — and I still write code every day. I reorganized the team's ticket handling and raised the quality and on-time rate of our deliveries.</p>
+      <p>My specialty is making Protheus talk to the rest of the business: <span class="hl">REST/SOAP APIs</span>, jobs, workflows and modern <span class="hl">Po-UI/Angular</span> screens, integrating the ERP with CRM, B2B e-commerce, BPM (Fluig), banks, mobility platforms, occupational health and, more recently, <span class="hl">generative AI</span> models.</p>
+      <p>I have a strong background in Brazilian tax compliance — <span class="hl">NF-e, NFS-e, SPED, EDI, CNAB, SINTEGRA, eSocial</span> and the 2026 Tax Reform (CBS/IBS) — and databases (SQL Server, Oracle, MySQL). Two stints inside TOTVS itself gave me product insight and a deep understanding of how the standard ERP works.</p>
+    </div>
+
+    <div class="value-grid">
+      <div class="value">
+        <div class="t"><span class="pt">Liderança técnica</span><span class="en">Technical leadership</span></div>
+        <p><span class="pt">Organização do atendimento de chamados, padrões de código, code review e report semanal à diretoria — mais qualidade e prazos cumpridos.</span><span class="en">Ticket-handling organization, coding standards, code review and weekly reports to management — higher quality and on-time delivery.</span></p>
+      </div>
+      <div class="value">
+        <div class="t"><span class="pt">Integração de ponta a ponta</span><span class="en">End-to-end integration</span></div>
+        <p><span class="pt">Do levantamento à API em produção: contrato, endpoints, jobs, log, tratamento de erro e documentação.</span><span class="en">From requirements to production API: contract, endpoints, jobs, logging, error handling and documentation.</span></p>
+      </div>
+      <div class="value">
+        <div class="t"><span class="pt">IA aplicada ao ERP</span><span class="en">AI applied to the ERP</span></div>
+        <p><span class="pt">Uso de LLMs (Claude, da Anthropic) dentro do Protheus e na rotina do time para acelerar análise e desenvolvimento.</span><span class="en">Using LLMs (Claude, by Anthropic) inside Protheus and in the team's workflow to speed up analysis and development.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projetos">
+    <div class="sec-head"><span class="sec-num">02</span><h2 class="sec-title"><span class="pt">Projetos em destaque</span><span class="en">Featured projects</span></h2><span class="sec-rule"></span></div>
+    <p class="sec-lead"><span class="pt">Alguns problemas reais que resolvi recentemente.</span><span class="en">Some real problems I solved recently.</span></p>
+
+    <div class="proj-grid">
+
+      <article class="proj feat">
+        <div class="proj-eyebrow"><span class="pt">IA generativa · Prova de conceito</span><span class="en">Generative AI · Proof of concept</span></div>
+        <h3 class="proj-title"><span class="pt">Relatórios financeiros em linguagem natural dentro do Protheus</span><span class="en">Natural-language financial reports inside Protheus</span></h3>
+        <dl>
+          <dt><span class="pt">Problema</span><span class="en">Problem</span></dt>
+          <dd><span class="pt">Gestores dependiam da TI para cada nova visão financeira, e cada relatório novo virava uma demanda de desenvolvimento.</span><span class="en">Managers depended on IT for every new financial view, and each new report became a development request.</span></dd>
+          <dt><span class="pt">Solução</span><span class="en">Solution</span></dt>
+          <dd><span class="pt">Serviço em TLPP que conecta o Protheus à API do Claude (Anthropic): o usuário descreve o que quer ver e recebe a análise pronta em HTML, com gráficos SVG gerados a partir dos dados do ERP.</span><span class="en">A TLPP service connecting Protheus to the Claude (Anthropic) API: the user describes what they want to see and gets a ready HTML analysis, with SVG charts generated from ERP data.</span></dd>
+          <dt><span class="pt">Resultado</span><span class="en">Outcome</span></dt>
+          <dd><span class="pt">Provou que dá para usar IA generativa com segurança sobre os dados do ERP, abrindo caminho para autoatendimento de relatórios.</span><span class="en">Proved that generative AI can be used safely on top of ERP data, paving the way for self-service reporting.</span></dd>
+        </dl>
+        <div class="proj-tags"><span>TLPP</span><span>REST</span><span>LLM API</span><span>Claude</span><span>SVG</span><span>SIGAFIN</span></div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-eyebrow">CRM ↔ ERP</div>
+        <h3 class="proj-title"><span class="pt">Integração Protheus × Ploomes CRM</span><span class="en">Protheus × Ploomes CRM integration</span></h3>
+        <dl>
+          <dt><span class="pt">Solução</span><span class="en">Solution</span></dt>
+          <dd><span class="pt">API REST com cadastro e atualização de clientes, busca em massa e marcação de registros integrados. Cada chamada roda num job isolado, sem travar o servidor REST, com log em JSON para rastreio.</span><span class="en">REST API for customer create/update, bulk lookup and sync flagging. Each call runs in an isolated job, without blocking the REST server, with JSON logs for traceability.</span></dd>
+          <dt><span class="pt">Resultado</span><span class="en">Outcome</span></dt>
+          <dd><span class="pt">Vendas e ERP com a mesma base de clientes, sem redigitação.</span><span class="en">Sales and ERP share one customer base, with no re-keying.</span></dd>
+        </dl>
+        <div class="proj-tags"><span>ADVPL</span><span>WSRESTFUL</span><span>StartJob</span><span>JSON</span></div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-eyebrow"><span class="pt">Serviços de campo · BPM</span><span class="en">Field service · BPM</span></div>
+        <h3 class="proj-title"><span class="pt">OS preventivas automáticas + Fluig</span><span class="en">Automatic preventive work orders + Fluig</span></h3>
+        <dl>
+          <dt><span class="pt">Solução</span><span class="en">Solution</span></dt>
+          <dd><span class="pt">Rotina que gera as ordens de serviço preventivas a partir dos contratos de manutenção e abre o processo de assistência técnica no Fluig, com histórico em tabela própria e alerta de ocorrências por e-mail.</span><span class="en">A routine that creates preventive work orders from maintenance contracts and starts the technical-assistance process in Fluig, with its own history table and e-mail alerts.</span></dd>
+          <dt><span class="pt">Resultado</span><span class="en">Outcome</span></dt>
+          <dd><span class="pt">Fim da abertura manual de preventivas e rastreio completo de cada OS.</span><span class="en">No more manual preventive orders, and full traceability of each one.</span></dd>
+        </dl>
+        <div class="proj-tags"><span>SIGATEC</span><span>Fluig</span><span>ADVPL</span><span>Job</span></div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-eyebrow">E-commerce B2B</div>
+        <h3 class="proj-title">Zoho Commerce + Zoho CRM + Protheus</h3>
+        <dl>
+          <dt><span class="pt">Solução</span><span class="en">Solution</span></dt>
+          <dd><span class="pt">Especificação completa da integração e endpoints REST para limite de crédito, inclusão de pedido de venda, estoque disponível e consulta de contratos.</span><span class="en">Full integration spec and REST endpoints for credit limit, sales order creation, available stock and contract lookup.</span></dd>
+          <dt><span class="pt">Resultado</span><span class="en">Outcome</span></dt>
+          <dd><span class="pt">Loja B2B vendendo com crédito e estoque do ERP em tempo real.</span><span class="en">B2B store selling with real-time ERP credit and stock.</span></dd>
+        </dl>
+        <div class="proj-tags"><span>REST API</span><span>SIGAFAT</span><span>MSExecAuto</span></div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-eyebrow"><span class="pt">Financeiro</span><span class="en">Finance</span></div>
+        <h3 class="proj-title"><span class="pt">Conciliação bancária automatizada</span><span class="en">Automated bank reconciliation</span></h3>
+        <dl>
+          <dt><span class="pt">Solução</span><span class="en">Solution</span></dt>
+          <dd><span class="pt">Importação de extratos (CSV e OFX) de meios de pagamento direto para a conciliação bancária padrão do SIGAFIN, respeitando a arquitetura do produto.</span><span class="en">Import of payment-provider statements (CSV and OFX) straight into SIGAFIN's standard bank reconciliation, following the product's architecture.</span></dd>
+          <dt><span class="pt">Resultado</span><span class="en">Outcome</span></dt>
+          <dd><span class="pt">Conciliação que era manual passou a ser feita pelo próprio ERP.</span><span class="en">Reconciliation that used to be manual is now done by the ERP.</span></dd>
+        </dl>
+        <div class="proj-tags"><span>SIGAFIN</span><span>OFX</span><span>CSV</span><span>ADVPL</span></div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-eyebrow"><span class="pt">Gestão de TI · IA</span><span class="en">IT management · AI</span></div>
+        <h3 class="proj-title"><span class="pt">Chamados sob controle com MCP</span><span class="en">Tickets under control with MCP</span></h3>
+        <dl>
+          <dt><span class="pt">Solução</span><span class="en">Solution</span></dt>
+          <dd><span class="pt">Conector MCP em Node.js ligado à API da plataforma de chamados, alimentando um painel ao vivo (responsável, solicitante, status, grupo e serviço), resumo diário e alertas automáticos.</span><span class="en">A Node.js MCP connector wired to the ticketing platform's API, feeding a live dashboard (owner, requester, status, group and service), a daily summary and automatic alerts.</span></dd>
+          <dt><span class="pt">Resultado</span><span class="en">Outcome</span></dt>
+          <dd><span class="pt">Analistas e áreas acompanham o progresso em tempo real; priorização mais clara e atendimento mais rápido.</span><span class="en">Analysts and departments follow progress in real time; clearer prioritization and faster response.</span></dd>
+        </dl>
+        <div class="proj-tags"><span>MCP</span><span>Node.js</span><span>REST API</span><span>Dashboard</span></div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-eyebrow"><span class="pt">Engenharia · DevOps</span><span class="en">Engineering · DevOps</span></div>
+        <h3 class="proj-title"><span class="pt">Governança das fontes Protheus</span><span class="en">Protheus source-code governance</span></h3>
+        <dl>
+          <dt><span class="pt">Solução</span><span class="en">Solution</span></dt>
+          <dd><span class="pt">Versionamento das fontes em GitLab + Azure DevOps, script Python que organiza os fontes por módulo e tipo, padrão de código do time e metodologia de merge com diff para fontes fiscais customizados em vários ambientes.</span><span class="en">Source versioning in GitLab + Azure DevOps, a Python script that organizes sources by module and type, team coding standards and a diff-based merge method for customized tax sources across environments.</span></dd>
+          <dt><span class="pt">Resultado</span><span class="en">Outcome</span></dt>
+          <dd><span class="pt">Histórico de cada alteração, menos retrabalho e atualização de NF-e sem perder customizações.</span><span class="en">Full change history, less rework and NF-e updates without losing customizations.</span></dd>
+        </dl>
+        <div class="proj-tags"><span>Git</span><span>Azure DevOps</span><span>Python</span><span>Code Review</span></div>
+      </article>
+
+    </div>
+
+    <div class="more-int">
+      <b><span class="pt">Outras integrações</span><span class="en">Other integrations</span></b>
+      <span class="pt">SOC (saúde ocupacional, SOAP) · Veloe Go (mobilidade/frota) · cartão corporativo American Express · plataforma de planejamento AllStrategy · recrutamento e seleção (SIGAATS) · chamados técnicos (SIGATEC) .</span>
+      <span class="en">SOC (occupational health, SOAP) · Veloe Go (fleet/mobility) · American Express corporate card · AllStrategy planning platform · recruitment (SIGAATS) · technical tickets (SIGATEC) .</span>
+    </div>
+    <p class="note no-print"><span class="pt">Projetos descritos de forma genérica, sem dados confidenciais de clientes ou empregadores.</span><span class="en">Projects described generically, without confidential client or employer data.</span></p>
+  </section>
+
+  <section id="competencias">
+    <div class="sec-head"><span class="sec-num">03</span><h2 class="sec-title"><span class="pt">Competências técnicas</span><span class="en">Technical skills</span></h2><span class="sec-rule"></span></div>
+    <div class="skills-cols">
+      <div>
+        <div class="skill-group">
+          <div class="skill-cat">ERP TOTVS Protheus</div>
+          <div class="chip-row">
+            <span class="chip solid">ADVPL</span><span class="chip solid">TLPP</span>
+            <span class="chip">MVC</span><span class="chip">Pontos de Entrada</span>
+            <span class="chip">REST/SOAP</span><span class="chip">MSExecAuto</span>
+            <span class="chip">Embedded SQL</span><span class="chip">Jobs &amp; Schedule</span><span class="chip">ProBat</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-cat"><span class="pt">Módulos</span><span class="en">Modules</span></div>
+          <div class="chip-row">
+            <span class="chip solid">SIGAFIN</span><span class="chip solid">SIGAFAT</span><span class="chip solid">SIGAGPE</span>
+            <span class="chip">SIGACOM</span><span class="chip">SIGALOJA</span><span class="chip">SIGATEC</span><span class="chip">SIGAPON</span>
+            <span class="chip">SIGATRM</span><span class="chip">SIGAATS</span><span class="chip">SIGAATF</span><span class="chip">SIGATMS</span><span class="chip">SIGACFG</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-cat"><span class="pt">Banco de dados</span><span class="en">Databases</span></div>
+          <div class="chip-row">
+            <span class="chip solid">SQL Server</span><span class="chip">Oracle</span><span class="chip">MySQL</span><span class="chip">PostgreSQL</span>
+            <span class="chip"><span class="pt">Tuning de consultas</span><span class="en">Query tuning</span></span><span class="chip">Stored Procedures</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-cat"><span class="pt">Fiscal</span><span class="en">Tax compliance (Brazil)</span></div>
+          <div class="chip-row">
+            <span class="chip solid">NF-e</span><span class="chip">NFS-e</span><span class="chip">SPED Fiscal</span><span class="chip">SPED Contribuições</span>
+            <span class="chip">EDI</span><span class="chip">CNAB 240/400</span><span class="chip">SINTEGRA</span><span class="chip">eSocial</span><span class="chip new">Reforma Tributária CBS/IBS</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="skill-group">
+          <div class="skill-cat"><span class="pt">Web &amp; integrações</span><span class="en">Web &amp; integrations</span></div>
+          <div class="chip-row">
+            <span class="chip solid">Po-UI</span><span class="chip">Angular</span><span class="chip">TypeScript</span>
+            <span class="chip">REST APIs</span><span class="chip">SOAP</span><span class="chip">JSON</span><span class="chip">Node.js</span><span class="chip">Fluig</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-cat"><span class="pt">IA &amp; automação</span><span class="en">AI &amp; automation</span></div>
+          <div class="chip-row">
+            <span class="chip new">LLM APIs (Claude)</span><span class="chip new">MCP</span><span class="chip new">Prompt engineering</span><span class="chip">Python</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-cat"><span class="pt">Ferramentas &amp; práticas</span><span class="en">Tools &amp; practices</span></div>
+          <div class="chip-row">
+            <span class="chip solid">Git</span><span class="chip">GitLab</span><span class="chip">Azure DevOps</span><span class="chip">VS Code</span>
+            <span class="chip">TDS / Developer Studio</span><span class="chip">Postman</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-cat"><span class="pt">Liderança</span><span class="en">Leadership</span></div>
+          <div class="chip-row">
+            <span class="chip solid">Code Review</span><span class="chip"><span class="pt">Padrões de código</span><span class="en">Coding standards</span></span>
+            <span class="chip"><span class="pt">Arquitetura</span><span class="en">Architecture</span></span><span class="chip"><span class="pt">Gestão de carteira</span><span class="en">Portfolio management</span></span>
+            <span class="chip"><span class="pt">Mentoria</span><span class="en">Mentoring</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experiencia">
+    <div class="sec-head"><span class="sec-num">04</span><h2 class="sec-title"><span class="pt">Experiência profissional</span><span class="en">Work experience</span></h2><span class="sec-rule"></span></div>
+    <div class="timeline">
+
+      <div class="tl-item">
+        <div class="tl-row"><div class="tl-role">Tech Lead &middot; <span class="co">VMI Security</span></div><div class="tl-meta">fev/2026 – <span class="pt">atual</span><span class="en">present</span> &middot; Lagoa Santa/MG</div></div>
+        <p class="tl-desc"><span class="pt">Entrada como Especialista em desenvolvimento; hoje responsável pela liderança técnica da equipe de sistemas.</span><span class="en">Joined as Development Specialist; now responsible for the technical leadership of the systems team.</span></p>
+        <ul class="tl-bullets pt">
+          <li><b>Reorganizei o atendimento de chamados</b> da equipe — triagem, priorização e acompanhamento por analista e por área —, reduzindo o tempo de atendimento.</li>
+          <li>Criei um <b>conector MCP integrado à plataforma de chamados</b>: painel ao vivo por responsável, solicitante, status e serviço, com resumo diário e alertas, dando a analistas e áreas visão em tempo real do progresso.</li>
+          <li><b>Melhorei a qualidade das entregas e o cumprimento de prazos</b> com padrões de código ADVPL/TLPP, code review e versionamento em GitLab + Azure DevOps.</li>
+          <li>Acompanho a carteira de projetos com <b>report semanal para a diretoria</b> (status, riscos, marcos e pendências).</li>
+          <li>Conduzo as integrações estratégicas com <b>CRM, BPM (Fluig), mobilidade e saúde ocupacional</b>, e levei <b>IA generativa</b> para o ERP (PoC com a API do Claude).</li>
+        </ul>
+        <ul class="tl-bullets en">
+          <li><b>Reorganized the team's ticket handling</b> — triage, prioritization and tracking by analyst and department — cutting response times.</li>
+          <li>Built an <b>MCP connector integrated with the ticketing platform</b>: a live dashboard by owner, requester, status and service, with daily summaries and alerts, giving analysts and departments real-time visibility of progress.</li>
+          <li><b>Improved delivery quality and on-time rate</b> with ADVPL/TLPP coding standards, code review and versioning in GitLab + Azure DevOps.</li>
+          <li>Track the project portfolio with a <b>weekly report to management</b> (status, risks, milestones, blockers).</li>
+          <li>Drive strategic integrations with <b>CRM, BPM (Fluig), mobility and occupational health</b>, and brought <b>generative AI</b> into the ERP (Claude API PoC).</li>
+        </ul>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-row"><div class="tl-role"><span class="pt">Especialista de Sistemas Pleno</span><span class="en">Systems Specialist</span> &middot; <span class="co">Brasil PCH S.A.</span></div><div class="tl-meta">nov/2025 – fev/2026 &middot; Belo Horizonte</div></div>
+        <ul class="tl-bullets pt">
+          <li>Soluções para o Protheus combinando <b>ADVPL/TLPP e Po-UI</b>: telas modernas, automação de processos e integrações.</li>
+        </ul>
+        <ul class="tl-bullets en">
+          <li>Protheus solutions combining <b>ADVPL/TLPP and Po-UI</b>: modern screens, process automation and integrations.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-row"><div class="tl-role"><span class="pt">Analista de Desenvolvimento Sênior</span><span class="en">Senior Developer</span> &middot; <span class="co">Santa Cruz Acabamentos</span></div><div class="tl-meta">jul/2022 – nov/2025 &middot; Belo Horizonte</div></div>
+        <ul class="tl-bullets pt">
+          <li>Conduzi a <b>migração do Protheus v11 → v12</b>: pacotes, dicionários, patches e adequação das customizações.</li>
+          <li>Rotinas fiscais de varejo: <b>NF-e, SPED Fiscal e Contribuições, EDI, CNAB e SINTEGRA</b>.</li>
+          <li>Pontos de entrada, cadastros, relatórios e integrações REST; telas Po-UI no padrão visual TOTVS.</li>
+          <li>Sustentação de SIGAFIN, SIGAFAT, SIGAGPE, SIGACOM e SIGALOJA.</li>
+        </ul>
+        <ul class="tl-bullets en">
+          <li>Led the <b>Protheus v11 → v12 upgrade</b>: packages, dictionaries, patches and customization fixes.</li>
+          <li>Retail tax routines: <b>NF-e, SPED Fiscal and Contributions, EDI, CNAB and SINTEGRA</b>.</li>
+          <li>Entry points, master data, reports and REST integrations; Po-UI screens following TOTVS design standards.</li>
+          <li>Support for SIGAFIN, SIGAFAT, SIGAGPE, SIGACOM and SIGALOJA.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-row"><div class="tl-role"><span class="pt">Analista de Desenvolvimento de Software</span><span class="en">Software Developer</span> &middot; <span class="co">TOTVS</span></div><div class="tl-meta">out/2018 – jul/2022 &middot; Belo Horizonte</div></div>
+        <ul class="tl-bullets pt">
+          <li>Desenvolvimento no produto <b>SIGAGPE</b> (folha, encargos, admissões, férias, rescisões e afastamentos).</li>
+          <li><b>eSocial</b> completo, SIGAPON e SIGATRM; geração de RAIS, DIRF, SEFIP e CAGED.</li>
+        </ul>
+        <ul class="tl-bullets en">
+          <li>Product development on <b>SIGAGPE</b> (payroll, labor charges, hiring, vacations, terminations and leaves).</li>
+          <li>Full <b>eSocial</b>, SIGAPON (time &amp; attendance) and SIGATRM; RAIS, DIRF, SEFIP and CAGED filings.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item condensed">
+        <div class="tl-row"><div class="tl-role"><span class="pt">Desenvolvedor de Software</span><span class="en">Software Developer</span> &middot; <span class="co">Solutii Sistemas</span></div><div class="tl-meta">dez/2017 – set/2018</div></div>
+        <p class="tl-desc"><span class="pt">Relatórios e automações para clientes Protheus, com atendimento técnico direto.</span><span class="en">Reports and automations for Protheus clients, with direct technical support.</span></p>
+      </div>
+
+      <div class="tl-item condensed">
+        <div class="tl-row"><div class="tl-role"><span class="pt">Analista de Negócios / Dev. ADVPL</span><span class="en">Business Analyst / ADVPL Developer</span> &middot; <span class="co">TOTVS</span></div><div class="tl-meta">ago/2013 – dez/2017</div></div>
+        <p class="tl-desc"><span class="pt">Implantação e customização de SIGAFIN, SIGACOM, SIGAATF, SIGAGPE, SIGACFG, SIGATMS e SIGAFAT em SQL Server, Oracle e MySQL.</span><span class="en">Implementation and customization of SIGAFIN, SIGACOM, SIGAATF, SIGAGPE, SIGACFG, SIGATMS and SIGAFAT on SQL Server, Oracle and MySQL.</span></p>
+      </div>
+
+      <div class="tl-item condensed">
+        <div class="tl-row"><div class="tl-role"><span class="pt">Início de carreira</span><span class="en">Early career</span></div><div class="tl-meta">1996 – 2013</div></div>
+        <div class="early">
+          <div><span class="y">2011 – 2013</span><b>Versa Informática</b> · <span class="pt">Programador Sênior — ERP em FoxPro 9, SPED Fiscal e PIS/Cofins.</span><span class="en">Senior Programmer — FoxPro 9 ERP, SPED Fiscal and PIS/Cofins.</span></div>
+          <div><span class="y">2000 – 2010</span><b>Byte Software</b> · <span class="pt">Programador — ERP, CRM e NF-e em Clipper, xHarbour, Delphi e VB; SINTEGRA, EDI, CNAB.</span><span class="en">Programmer — ERP, CRM and NF-e in Clipper, xHarbour, Delphi and VB; SINTEGRA, EDI, CNAB.</span></div>
+          <div><span class="y">1996 – 2000</span><b>Banco do Brasil · Codeme · Infocenter</b> · <span class="pt">Suporte, redes e servidores Windows/Linux.</span><span class="en">Support, networking and Windows/Linux servers.</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="formacao">
+    <div class="sec-head"><span class="sec-num">05</span><h2 class="sec-title"><span class="pt">Formação e idiomas</span><span class="en">Education &amp; languages</span></h2><span class="sec-rule"></span></div>
+    <div class="edu-cols">
+      <div>
+        <div class="edu-item">
+          <div><div class="edu-title"><span class="pt">Pós-graduação · Engenharia de Dados</span><span class="en">Graduate certificate · Data Engineering</span></div><div class="edu-inst">Anhanguera Educacional</div></div>
+          <div class="edu-period"><span class="pt">em curso · conclusão 02/2027</span><span class="en">in progress · ends 02/2027</span></div>
+        </div>
+        <div class="edu-item">
+          <div><div class="edu-title"><span class="pt">Pós-graduação · Desenvolvimento Web Full Stack</span><span class="en">Graduate certificate · Full Stack Web Development</span></div><div class="edu-inst">Anhanguera Educacional</div></div>
+          <div class="edu-period">2025 – 2026</div>
+        </div>
+        <div class="edu-item">
+          <div><div class="edu-title"><span class="pt">Bacharelado · Análise e Desenvolvimento de Sistemas</span><span class="en">Bachelor's · Systems Analysis and Development</span></div><div class="edu-inst">Anhanguera Educacional</div></div>
+          <div class="edu-period">2022 – 2025</div>
+        </div>
+        <div class="edu-item">
+          <div><div class="edu-title"><span class="pt">Técnico em Processamento de Dados</span><span class="en">Technical degree · Data Processing</span></div><div class="edu-inst">Colégio Brasileiro</div></div>
+          <div class="edu-period">1995 – 1998</div>
+        </div>
+      </div>
+      <div>
+        <div class="edu-item">
+          <div><div class="edu-title"><span class="pt">Português</span><span class="en">Portuguese</span></div><div class="edu-inst"><span class="pt">Nativo</span><span class="en">Native</span></div></div>
+        </div>
+        <div class="edu-item">
+          <div><div class="edu-title"><span class="pt">Inglês</span><span class="en">English</span></div><div class="edu-inst"><span class="pt">Leitura técnica e documentação · em curso</span><span class="en">Technical reading and documentation · studying</span></div></div>
+        </div>
+        <div class="edu-item">
+          <div><div class="edu-title"><span class="pt">Espanhol</span><span class="en">Spanish</span></div><div class="edu-inst"><span class="pt">Em curso</span><span class="en">Studying</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="contact-card">
+      <div>
+        <h3><span class="pt">Vamos <span class="accent">conversar?</span></span><span class="en">Let's <span class="accent">talk?</span></span></h3>
+        <p><span class="pt">Busco uma posição de Tech Lead, Especialista ou Arquiteto Protheus — CLT ou PJ, remoto ou híbrido. Respondo rápido por e-mail, WhatsApp ou LinkedIn.</span><span class="en">I'm looking for a Tech Lead, Specialist or Protheus Architect role — full-time or contractor, remote or hybrid. I reply quickly by e-mail, WhatsApp or LinkedIn.</span></p>
+      </div>
+      <div class="contact-list">
+        <div class="contact-item"><span class="k">E-mail</span><a href="mailto:rsstecca@gmail.com">rsstecca@gmail.com</a></div>
+        <div class="contact-item"><span class="k">WhatsApp</span><a href="https://wa.me/5531995495515" target="_blank" rel="noopener">(31) 99549-5515</a></div>
+        <div class="contact-item"><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/silvio-c%C3%A9sar-stecca-devprotheus/" target="_blank" rel="noopener">in/silvio-césar-stecca-devprotheus</a></div>
+        <div class="contact-item"><span class="k">GitHub</span><a href="https://github.com/rsstecca" target="_blank" rel="noopener">github.com/rsstecca</a></div>
+        <div class="contact-item"><span class="k"><span class="pt">Local</span><span class="en">Location</span></span><span class="v">Belo Horizonte, MG · <span class="pt">remoto / híbrido</span><span class="en">remote / hybrid</span></span></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>$ Silvio César Stecca <span class="dot">&middot;</span> Tech Lead &amp; <span class="pt">Especialista Protheus</span><span class="en">Protheus Specialist</span> <span class="dot">&middot;</span> <span class="pt">aberto a oportunidades CLT, PJ e consultoria</span><span class="en">open to full-time, contract and consulting roles</span></footer>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var btns = document.querySelectorAll('.lang button');
+  function setLang(l){
+    root.setAttribute('lang', l);
+    btns.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang === l ? 'true' : 'false'); });
+    document.title = l === 'en'
+      ? 'Silvio César Stecca — Tech Lead · TOTVS Protheus Specialist (ADVPL/TLPP)'
+      : 'Silvio César Stecca — Tech Lead · Especialista TOTVS Protheus (ADVPL/TLPP)';
+    try{ localStorage.setItem('lang', l); }catch(e){}
+  }
+  btns.forEach(function(b){ b.addEventListener('click', function(){ setLang(b.dataset.lang); }); });
+  var l = null;
+  var q = new URLSearchParams(location.search).get('lang');
+  if(q === 'en' || q === 'pt'){ l = q === 'en' ? 'en' : 'pt-BR'; }
+  if(!l){ try{ l = localStorage.getItem('lang'); }catch(e){} }
+  if(!l){ l = (navigator.language || 'pt').toLowerCase().indexOf('pt') === 0 ? 'pt-BR' : 'en'; }
+  setLang(l);
+  var els=document.querySelectorAll('.value, .proj, .skill-group, .tl-item, .edu-cols, .contact-card');
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{threshold:.08});
+    els.forEach(function(el){ el.classList.add('reveal'); io.observe(el); });
+  }
+  window.addEventListener('beforeprint', function(){ els.forEach(function(el){ el.classList.add('in'); }); });
+})();
+</script>
+</body>
+</html>
